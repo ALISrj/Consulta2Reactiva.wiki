@@ -1,1 +1,2 @@
-Welcome to the Consulta2Reactiva wiki!
+* Manifiesto Reactivo
+
