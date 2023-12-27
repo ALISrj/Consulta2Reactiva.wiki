@@ -21,3 +21,20 @@ En el amplio mundo del desarrollo de software se requiere un enfoque estructurad
 La idea fundamental del patrón Observer parte de un objeto observable mantiene una lista de observadores o suscriptores que desean ser informados sobre cualquier cambio en su estado, es decir cuando el observable cambia, notifica a todos los observadores registrados y les brinda la información necesaria para que estos puedan realizar una acción en función del cambio. Este patrón genera una dependencia de muchos a uno.
 
 ## Ventajas y Desventajas
+
+Todo paradigma de programación trae consigo algunas ventajas y desventajas, a continuación las ventajas y desventajas de la programación reactiva.
+
+* Ventajas
+
+  *  Mejora la capacidad de respuesta. Esto significa que los usuarios experimentarán tiempos de carga más rápidos y una interacción más fluida con la aplicación.
+  *  Escalabilidad. La programación reactiva se adapta bien a entornos con demandas cambiantes, ya sea agregando más recursos o distribuyendo la carga entre varios servidores.
+  *  Modularidad y reutlización. Al basarse en componentes independientes y desacoplados, facilita la reutilización de código y la implementación de cambios en partes específicas sin afectar el resto.
+  *  Menos consumo de recursos. Por la gestión eficiente de los datos, se minimiza el consumo de recursos. Esto se traduce en una menor carga para el servidor y una mejor eficiencia energética, lo que puede resultar en ahorro de costos y una menor huella de carbono.
+
+* Desventajas
+
+  *  Curva de aprendizaje. Se requeire un proceso de aprendizaje más largo y complejo en comparación con otros paradigmas ya que los desarroladores deben familiarizarse con nuevos conceptos y dominar nuevas herramientas y librerias.
+  *  Complejidad de Código. La naturaleza asincrónica de la programación reactiva puede resultar en un código más complejo y difícil de entender. 
+  *  Herramientas y librerias específicas. La programación reactiva a menudo requiere el uso de herramientas y librerías específicas para implementar correctamente los flujos de datos y la comunicación asincrónica.
+  *  Complejidad de depuración. Debido a la naturaleza asincrónica de la programación reactiva, la depuración de errores puede ser más compleja. El seguimiento de flujos de datos y eventos puede resultar difícil y requerir herramientas y técnicas especiales para facilitar la identificación y resolución de problemas.
+
