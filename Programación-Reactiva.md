@@ -13,3 +13,10 @@ El "Manifiesto Reactivo" es un documento donde constan los principios fundamenta
 * **Elástico**: El sistema se mantiene receptivo bajo una carga de trabajo variable. Los sistemas reaccionan a los cambios en la tasa de entradas, aumentando o disminuyendo los recursos para satisfacer la demanda de entradas.
 
 * **Impulsado por mensajes**: Los sistemas reactivos se basan en el paso asíncrono de mensajes para establecer un límite entre los componentes que garantizan un acoplamiento flexible, aislamiento y transparencia de ubicación.
+
+## Patrón Observer
+
+En el amplio mundo del desarrollo de software se requiere un enfoque estructurado y eficiente para lograr resultados óptimos. Gracias a que las prácticas de desarrollo han evolucionado se han creado patrones de diseño, que son soluciones probadas para problemas comunes, estos patrones agilizan el desarrollo y reducen los costos, ya que nos dan un camino a seguir. Uno de estos patrones es el patrón Observer.
+
+La idea fundamental del patrón Observer parte de un objeto observable mantiene una lista de observadores o suscriptores que desean ser informados sobre cualquier cambio en su estado, es decir cuando el observable cambia, notifica a todos los observadores registrados y les brinda la información necesaria para que estos puedan realizar una acción en función del cambio. Este patrón genera una dependencia de muchos a uno.
+
