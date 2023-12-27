@@ -20,3 +20,4 @@ En el amplio mundo del desarrollo de software se requiere un enfoque estructurad
 
 La idea fundamental del patrón Observer parte de un objeto observable mantiene una lista de observadores o suscriptores que desean ser informados sobre cualquier cambio en su estado, es decir cuando el observable cambia, notifica a todos los observadores registrados y les brinda la información necesaria para que estos puedan realizar una acción en función del cambio. Este patrón genera una dependencia de muchos a uno.
 
+## Ventajas y Desventajas
