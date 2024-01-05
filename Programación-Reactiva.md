@@ -54,7 +54,7 @@ También existe ReactiveRX que es un proyecto "Open source" que se encarga de ll
 
 ## Operadores
 
-Los operadores en programación reactiva son elementos clave que permiten a los programadores manipular y transformar secuencias de eventos. Estos operadores pueden ser utilizados para filtrar, mapear, combinar y manipular flujos de datos, lo que resulta fundamental en el desarrollo de aplicaciones reactivas. Se clasifican en operadores de creación, combinación, trasnformación, filtración. Ejemplos:
+Los operadores en programación reactiva son elementos clave que permiten a los programadores manipular y transformar secuencias de eventos. Estos operadores pueden ser utilizados para filtrar, mapear, combinar y manipular flujos de datos, lo que resulta fundamental en el desarrollo de aplicaciones reactivas. Se clasifican en operadores de creación, combinación, trasnformación, filtración, condicionales-booleanos, matemáticos y de agregación. Ejemplos:
 
 * Creación
   * Range
@@ -66,4 +66,8 @@ Los operadores en programación reactiva son elementos clave que permiten a los 
   * Map
   * Scan
 * Filtración
-
+  * Filter
+  * TakeWhile
+* Matemáticos y agregación
+  * Count
+  * Reduce
