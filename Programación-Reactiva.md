@@ -38,5 +38,18 @@ Todo paradigma de programación trae consigo algunas ventajas y desventajas, a c
   *  **Herramientas y librerias específicas.** La programación reactiva a menudo requiere el uso de herramientas y librerías específicas para implementar correctamente los flujos de datos y la comunicación asincrónica.
   *  **Complejidad de depuración.** Debido a la naturaleza asincrónica de la programación reactiva, la depuración de errores puede ser más compleja. El seguimiento de flujos de datos y eventos puede resultar difícil y requerir herramientas y técnicas especiales para facilitar la identificación y resolución de problemas.
 
+## Frameworks
+
+Los frameworks son una especie de esquema que cuenta con diversas funcionalidades que puede ser utilizada en proyectos. Ellos cuentan con herramientas, sistemas, componentes y guías que agilizan el proceso de creación de soluciones. Para cada lenguaje de programación existen varios frameworks que ayudan a implmentar la programación reactiva, por ejemplo en JavaScript:
+
+* RxJS
+* React
+* Vue.js
+
+
+
 
 ## Operadores
+
+Los operadores en programación reactiva son elementos clave que permiten a los programadores manipular y transformar secuencias de eventos. Estos operadores pueden ser utilizados para filtrar, mapear, combinar y manipular flujos de datos, lo que resulta fundamental en el desarrollo de aplicaciones reactivas.
+
