@@ -57,17 +57,16 @@ También existe ReactiveRX que es un proyecto "Open source" que se encarga de ll
 Los operadores en programación reactiva son elementos clave que permiten a los programadores manipular y transformar secuencias de eventos. Estos operadores pueden ser utilizados para filtrar, mapear, combinar y manipular flujos de datos, lo que resulta fundamental en el desarrollo de aplicaciones reactivas. Se clasifican en operadores de creación, combinación, trasnformación, filtración, condicionales-booleanos, matemáticos y de agregación. Ejemplos:
 
 * Creación
-  * Range
-  * fromEvent
+  * Range - Crea un observable que emite una secuencia de números en un rango específico.
 * Combinación
-  * merge
-  * concat
+  * merge - Combina múltiples observables en uno solo, emitiendo los valores de cada observable a medida que llegan.
+  * concat - Concatena múltiples observables, emitiendo los valores de uno antes de pasar al siguiente.
 * Transformación
-  * Map
-  * Scan
+  * Map - Concatena múltiples observables, emitiendo los valores de uno antes de pasar al siguiente.
+  * Scan - Aplica una función acumulativa a los elementos emitidos por un observable, acumulando y emitiendo los resultados en cada paso.
 * Filtración
-  * Filter
-  * TakeWhile
+  * Filter - Filtra los elementos emitidos por un observable basándose en un predicado o condición.
+  * TakeWhile - Emite elementos del observable mientras se cumpla una condición específica.
 * Matemáticos y agregación
-  * Count
-  * Reduce
+  * Count - Cuenta la cantidad de elementos emitidos por un observable y emite el resultado.
+  * Reduce - Acumula los elementos emitidos por un observable utilizando una función acumulativa y emite el resultado final.
