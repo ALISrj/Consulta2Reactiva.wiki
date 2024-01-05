@@ -46,6 +46,12 @@ Los frameworks son una especie de esquema que cuenta con diversas funcionalidade
 * React
 * Vue.js
 
+También existe ReactiveRX que es un proyecto "Open source" que se encarga de llevar el paradigma reactivo a diversos lenguajes.
+* Java - RXJava
+* C# - RX.net
+* Scala - EXScala
+* Dart - RxDart
+
 ## Operadores
 
 Los operadores en programación reactiva son elementos clave que permiten a los programadores manipular y transformar secuencias de eventos. Estos operadores pueden ser utilizados para filtrar, mapear, combinar y manipular flujos de datos, lo que resulta fundamental en el desarrollo de aplicaciones reactivas. Se clasifican en operadores de creación, combinación, trasnformación, filtración. Ejemplos:
