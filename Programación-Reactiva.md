@@ -46,10 +46,18 @@ Los frameworks son una especie de esquema que cuenta con diversas funcionalidade
 * React
 * Vue.js
 
-
-
-
 ## Operadores
 
-Los operadores en programación reactiva son elementos clave que permiten a los programadores manipular y transformar secuencias de eventos. Estos operadores pueden ser utilizados para filtrar, mapear, combinar y manipular flujos de datos, lo que resulta fundamental en el desarrollo de aplicaciones reactivas.
+Los operadores en programación reactiva son elementos clave que permiten a los programadores manipular y transformar secuencias de eventos. Estos operadores pueden ser utilizados para filtrar, mapear, combinar y manipular flujos de datos, lo que resulta fundamental en el desarrollo de aplicaciones reactivas. Se clasifican en operadores de creación, combinación, trasnformación, filtración. Ejemplos:
+
+* Creación
+  * Range
+  * fromEvent
+* Combinación
+  * merge
+  * concat
+* Transformación
+  * Map
+  * Scan
+* Filtración
 
