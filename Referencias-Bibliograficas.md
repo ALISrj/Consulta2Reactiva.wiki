@@ -7,3 +7,6 @@
 * KeepCoding, R. (2023a, julio 12). ¿Qué es la programación reactiva? | KeepCoding Bootcamps. KeepCoding Bootcamps. https://keepcoding.io/blog/que-es-la-programacion-reactiva/#La_evolucion_de_la_programacion
 * KeepCoding, R. (2023b, septiembre 15). ¿Qué es el patrón Observer y cómo se usa? KeepCoding Bootcamps. https://keepcoding.io/blog/patron-observer-y-como-se-usa/#Componentes_del_patron_Observer
 * KeepCoding, R. (2023c, octubre 30). Programación reactiva en JavaScript: pasos iniciales. KeepCoding Bootcamps. https://keepcoding.io/blog/programacion-reactiva-en-javascript/#El_patron_de_diseno_en_la_programacion_reactiva
+* Operadores - documentación RXJS. (s. f.). https://www.rxjs.es/conceptos/operators#que-son-los-operadores
+* ¿Qué es la programación reactiva y cómo funciona? (s. f.). EDteam - En español nadie te explica mejor. https://ed.team/blog/que-es-la-programacion-reactiva-y-como-funciona
+* ¿Qué son los frameworks y para qué sirven? (s. f.). https://www.hostgator.mx/blog/frameworks-en-programacion/
