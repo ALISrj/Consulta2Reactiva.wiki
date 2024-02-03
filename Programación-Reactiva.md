@@ -6,7 +6,7 @@ La programación reactiva es un paradigma enfocado en el trabajo con flujos de d
 
 El "Manifiesto Reactivo" es un documento donde constan los principios fundamentales de la programación reactiva. El manifiesto establece una serie de características que tiene que tener una aplicación para asegurar su calidad. Los sistemas construidos como sistemas reactivos son más flexibles y escalables. Los sistemas reactivos cumplen las siguientes características:
 
-* **Sensibles/Receptivos**: Se enfocan en proporcionar tiempos de respuesta rápidos y consistentes, estosimplifica la gestión de errores, genera confianza en el usuario final y fomenta una mayor interacción.
+* **Sensibles/Receptivos**: Se enfocan en proporcionar tiempos de respuesta rápidos y consistentes, esto simplifica la gestión de errores, genera confianza en el usuario final y fomenta una mayor interacción.
 
 * **Resistentes**: El sistema se mantiene receptivo ante fallos, las fallas están contenidas en componentes que son aislados y por lo tanto no pueden comprometer el sistema entero.
 
