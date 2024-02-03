@@ -62,7 +62,7 @@ Los operadores en programación reactiva son elementos clave que permiten a los 
   * merge - Combina múltiples observables en uno solo, emitiendo los valores de cada observable a medida que llegan.
   * concat - Concatena múltiples observables, emitiendo los valores de uno antes de pasar al siguiente.
 * Transformación
-  * Map - Concatena múltiples observables, emitiendo los valores de uno antes de pasar al siguiente.
+  * Map - Trasnforma los datos de acuerdo a una orden.
   * Scan - Aplica una función acumulativa a los elementos emitidos por un observable, acumulando y emitiendo los resultados en cada paso.
 * Filtración
   * Filter - Filtra los elementos emitidos por un observable basándose en un predicado o condición.
