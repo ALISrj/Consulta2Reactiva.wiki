@@ -33,7 +33,7 @@ Todo paradigma de programación trae consigo algunas ventajas y desventajas, a c
 
 * Desventajas
 
-  *  **Curva de aprendizaje.** Se requiere un proceso de aprendizaje más largo y complejo en comparación con otros paradigmas ya que los desarroladores deben familiarizarse con nuevos conceptos y dominar nuevas herramientas y librerias.
+  *  **Curva de aprendizaje.** Se requiere un proceso de aprendizaje más largo y complejo en comparación con otros paradigmas ya que los desarrolladores deben familiarizarse con nuevos conceptos y dominar nuevas herramientas y librerias.
   *  **Complejidad de Código.** La naturaleza asincrónica de la programación reactiva puede resultar en un código más complejo y difícil de entender. 
   *  **Herramientas y librerias específicas.** La programación reactiva a menudo requiere el uso de herramientas y librerías específicas para implementar correctamente los flujos de datos y la comunicación asincrónica.
   *  **Complejidad de depuración.** Debido a la naturaleza asincrónica de la programación reactiva, la depuración de errores puede ser más compleja. El seguimiento de flujos de datos y eventos puede resultar difícil y requerir herramientas y técnicas especiales para facilitar la identificación y resolución de problemas.
