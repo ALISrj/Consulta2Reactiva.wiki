@@ -28,7 +28,7 @@ Todo paradigma de programación trae consigo algunas ventajas y desventajas, a c
 
   *  **Mejora la capacidad de respuesta.** Esto significa que los usuarios experimentarán tiempos de carga más rápidos y una interacción más fluida con la aplicación.
   *  **Escalabilidad.** La programación reactiva se adapta bien a entornos con demandas cambiantes, ya sea agregando más recursos o distribuyendo la carga entre varios servidores.
-  *  **Modularidad y reutlización.** Al basarse en componentes independientes y desacoplados, facilita la reutilización de código y la implementación de cambios en partes específicas sin afectar el resto.
+  *  **Modularidad y reutulización.** Al basarse en componentes independientes y desacoplados, facilita la reutilización de código y la implementación de cambios en partes específicas sin afectar el resto.
   *  **Menos consumo de recursos.** Por la gestión eficiente de los datos, se minimiza el consumo de recursos. Esto se traduce en una menor carga para el servidor y una mejor eficiencia energética, lo que puede resultar en ahorro de costos y una menor huella de carbono.
 
 * Desventajas
